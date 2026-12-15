@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="tonal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found | EmuFive</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0c0a08">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script src="/i18n.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/system.css">
+<style>
+:root {
+  --p-bg: #0c0a08; --p-surface: #181512; --p-ink: #ffffff; --p-muted: #8f8a84;
+  --p-accent: #c9a45a; --p-accent-ink: #0c0a08; --p-action: #c9a45a; --p-action-ink: #0c0a08;
+  --p-inv-bg: #ffffff; --p-inv-surface: #ebebeb; --p-inv-ink: #0c0a08; --p-inv-muted: #5c5b59;
+  --p-inv-accent: #0c0a08; --p-inv-accent-ink: #ffffff; --p-inv-action: #0c0a08; --p-inv-action-ink: #ffffff;
+  --font-display: "Funnel Display", system-ui, sans-serif;
+  --font-text: "Funnel Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+  --ly-scale: 0.98;
+}
+</style>
+<link rel="stylesheet" href="/site.css">
+<style>
+  html, body { background: #0c0a08; color: #e9e2d6; }
+  .nf { min-height: 100svh; display: grid; place-items: center; text-align: center; padding: 40px 24px;
+    background: radial-gradient(60% 50% at 50% 40%, rgb(201 164 90 / .16), transparent 70%); }
+  .nf__logo { width: 168px; height: auto; margin: 0 auto 48px; display: block; }
+  .nf__code { font: 700 clamp(120px, 22vw, 240px)/.85 var(--font-display); letter-spacing: -.04em; margin: 0;
+    background: linear-gradient(100deg, #f3dfa8, #d9cbff 55%, #c2e8ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .nf h1 { font: 600 clamp(28px, 4vw, 40px)/1.15 var(--font-display); margin: 24px 0 12px; }
+  .nf p:not(.nf__code) { margin: 0 auto 32px; max-width: 42ch; opacity: .75; font-size: 18px; }
+  .nf__actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  .nf .footer__langs { justify-content: center; border-top-color: rgb(255 255 255 / .12); margin-top: 56px; }
+</style>
+</head>
+<body>
+<main class="nf">
+  <div>
+    <a href="/"><img class="nf__logo" src="/assets/emufive-logo.png" alt="EmuFive" width="1498" height="352"></a>
+    <p class="nf__code" aria-hidden="true">404</p>
+    <h1 data-i18n="_404_h">This page does not exist</h1>
+    <p data-i18n="_404_p">The link may be old, or the page has moved.</p>
+    <div class="nf__actions">
+      <a class="btn btn--primary" href="/" data-i18n="_404_home">Back to EmuFive</a>
+      <a class="btn btn--secondary" href="/#install" data-i18n="t13">See the install steps</a>
+    </div>
+    <nav class="footer__langs" aria-label="Language"><span data-i18n-lang>Language</span><ul><li><a data-lang-link href="/?lang=en" hreflang="en" lang="en">English</a></li><li><a data-lang-link href="/ar/" hreflang="ar" lang="ar">العربية</a></li><li><a data-lang-link href="/zh-CN/" hreflang="zh-CN" lang="zh-CN">中文</a></li><li><a data-lang-link href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a data-lang-link href="/es/" hreflang="es" lang="es">Español</a></li><li><a data-lang-link href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a data-lang-link href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a data-lang-link href="/pt-BR/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a data-lang-link href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li></ul></nav>
+  </div>
+</main>
+</body>
+</html>
