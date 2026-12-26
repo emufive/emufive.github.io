@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="it" dir="ltr" data-page-lang="it" data-type="software" data-radius="soft" data-ground="sand" data-buttons="tonal" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EmuFive: un emulatore PS5 per PS4 con jailbreak</title>
+<meta name="description" content="Gioca ai giochi PS5 su una PS4 con jailbreak. EmuFive dà alla tua PS4 una schermata Home in stile PS5 con trofei, screenshot e trucchi. Libero e open source.">
+<meta name="keywords" content="EmuFive, PS5 emulator, PS4, jailbroken PS4, PS4 Linux, KytyPS5, PS4 Multiboot, GoldHEN, PS5 games on PS4">
+<meta name="author" content="Chokri Hammedi (blue0x1)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EmuFive">
+<meta property="og:url" content="https://emufive.github.io/it/">
+<meta property="og:title" content="EmuFive: un emulatore PS5 per PS4 con jailbreak">
+<meta property="og:description" content="Gioca ai giochi PS5 su una PS4 con jailbreak. EmuFive dà alla tua PS4 una schermata Home in stile PS5 con trofei, screenshot e trucchi. Libero e open source.">
+<meta property="og:image" content="https://emufive.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EmuFive: play PS5 games on a jailbroken PS4, with the EmuFive home screen">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EmuFive: un emulatore PS5 per PS4 con jailbreak">
+<meta name="twitter:description" content="Gioca ai giochi PS5 su una PS4 con jailbreak. EmuFive dà alla tua PS4 una schermata Home in stile PS5 con trofei, screenshot e trucchi. Libero e open source.">
+<meta name="twitter:image" content="https://emufive.github.io/share.jpg">
+<meta name="twitter:image:alt" content="EmuFive: play PS5 games on a jailbroken PS4, with the EmuFive home screen">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "inLanguage": "it",
+  "name": "EmuFive",
+  "description": "Gioca ai giochi PS5 su una PS4 con jailbreak. EmuFive dà alla tua PS4 una schermata Home in stile PS5 con trofei, screenshot e trucchi. Libero e open source.",
+  "url": "https://emufive.github.io/",
+  "image": "https://emufive.github.io/share.jpg",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Linux on a jailbroken PS4",
+  "softwareVersion": "1.0.19",
+  "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "downloadUrl": "https://github.com/blue0x1/EmuFive/releases/latest",
+  "codeRepository": "https://github.com/blue0x1/EmuFive",
+  "author": { "@type": "Person", "name": "Chokri Hammedi", "alternateName": "blue0x1", "url": "https://github.com/blue0x1" }
+}
+</script>
+<meta name="theme-color" content="#0c0a08">
+<link rel="canonical" href="https://emufive.github.io/it/">
+<link rel="alternate" hreflang="en" href="https://emufive.github.io/">
+<link rel="alternate" hreflang="ar" href="https://emufive.github.io/ar/">
+<link rel="alternate" hreflang="zh-CN" href="https://emufive.github.io/zh-CN/">
+<link rel="alternate" hreflang="fr" href="https://emufive.github.io/fr/">
+<link rel="alternate" hreflang="es" href="https://emufive.github.io/es/">
+<link rel="alternate" hreflang="de" href="https://emufive.github.io/de/">
+<link rel="alternate" hreflang="it" href="https://emufive.github.io/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://emufive.github.io/pt-BR/">
+<link rel="alternate" hreflang="tr" href="https://emufive.github.io/tr/">
+<link rel="alternate" hreflang="x-default" href="https://emufive.github.io/">
+<script src="/i18n.js?v=8c2a7e55"></script>
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/system.css?v=2facb5c5">
+<link rel="stylesheet" href="/assets/ui/cards.css?v=2ed4b9d5">
+<link rel="stylesheet" href="/assets/motion/motion.css?v=948bfb71">
+<link rel="stylesheet" href="/assets/backgrounds/backgrounds.css?v=86fcfe35">
+<link rel="stylesheet" href="/assets/layout/layout.css?v=8ae1ad2d">
+<link rel="stylesheet" href="/assets/icons/icon.css?v=a51a01a7">
+<style>
+:root {
+  --p-bg: #0c0a08; --p-surface: #181512; --p-ink: #ffffff; --p-muted: #8f8a84;
+  --p-accent: #c9a45a; --p-accent-ink: #0c0a08; --p-action: #c9a45a; --p-action-ink: #0c0a08;
+  --p-inv-bg: #ffffff; --p-inv-surface: #ebebeb; --p-inv-ink: #0c0a08; --p-inv-muted: #5c5b59;
+  --p-inv-accent: #0c0a08; --p-inv-accent-ink: #ffffff; --p-inv-action: #0c0a08; --p-inv-action-ink: #ffffff;
+  --font-display: "Funnel Display", system-ui, sans-serif;
+  --font-text: "Funnel Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+  --ly-scale: 0.98;
+}
+</style>
+<link rel="stylesheet" href="/assets/diagrams/diagram.css?v=8fa05c05">
+<link rel="stylesheet" href="/site.css?v=bf8731c9">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="/assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="/assets/moments/moments.js">
+<link rel="modulepreload" href="/assets/moments/lib.js">
+<link rel="modulepreload" href="/assets/moments/liquid-type/moment.js">
+</head>
+<!-- type: software (an emulator, site-kind software)
+     deal: hero centred, nav centre (nav-cards redealt: no photographs for its cards), close type,
+     footer statement, rhythm dark-band, buttons tonal, mark: the client's own logo, ground sand,
+     palette warm-black-gold (the client's logo is gold on black), type funnel
+     effect: silk-folds in the hero window
+     moments: liquid-type on the CPU statement (#cpu) -->
+<body>
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a data-i18n="t1" class="skip-link" href="#top">Vai al contenuto</a>
+    <a class="nav__logo" href="#top"><img class="logo-img" src="/assets/emufive-logo.png" alt="EmuFive" width="1498" height="352"></a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a data-i18n="t2" class="nav__link" href="#features">Funzioni</a></div>
+      <div class="nav__item"><a data-i18n="t3" class="nav__link" href="#parts">Componenti</a></div>
+      <div class="nav__item"><a data-i18n="t4" class="nav__link" href="#install">Installa</a></div>
+      <div class="nav__item"><a data-i18n="t5" class="nav__link" href="#games">Giochi</a></div>
+      <div class="nav__item"><a data-i18n="t6" class="nav__link" href="#changelog">Novità</a></div>
+      <div class="nav__item"><a data-i18n="t7" class="nav__link" href="#help">Aiuto</a></div>
+    </nav>
+    <div class="nav__actions">
+      <details class="lang">
+        <summary aria-label="Language"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span data-lang-now>English</span></summary>
+        <ul class="lang__menu"><li><a data-lang-link href="/?lang=en" hreflang="en" lang="en">English</a></li><li><a data-lang-link href="/ar/" hreflang="ar" lang="ar">العربية</a></li><li><a data-lang-link href="/zh-CN/" hreflang="zh-CN" lang="zh-CN">中文</a></li><li><a data-lang-link href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a data-lang-link href="/es/" hreflang="es" lang="es">Español</a></li><li><a data-lang-link href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a data-lang-link href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a data-lang-link href="/pt-BR/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a data-lang-link href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li></ul>
+      </details>
+      <a class="gh-star" href="https://github.com/blue0x1/EmuFive" target="_blank" rel="noopener" aria-label="EmuFive su GitHub" data-i18n-aria="t112"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="gh-star__n"><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 .25a.75.75 0 0 1 .67.42l1.88 3.81 4.21.61a.75.75 0 0 1 .41 1.28l-3.04 2.97.72 4.19a.75.75 0 0 1-1.09.79L8 12.34l-3.76 1.98a.75.75 0 0 1-1.09-.79l.72-4.19L.83 6.37a.75.75 0 0 1 .41-1.28l4.21-.61L7.33.67A.75.75 0 0 1 8 .25z"/></svg><span data-stars>433</span></span></a>
+      <a data-i18n="t8" class="btn btn--primary" href="https://github.com/blue0x1/EmuFive/releases/latest" target="_blank" rel="noopener">Ottieni EmuFive</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero-split">
+      <div class="hero__c">
+        <a data-i18n="t9" class="pill" href="#changelog"><span>È uscito EmuFive <span data-version>1.0.19</span></span><span class="muted">Guarda le novità</span></a>
+        <h1 data-i18n="t10" id="hero-h">Gioca ai giochi PS5 su una PS4 con jailbreak</h1>
+        <p data-i18n="t11" class="hero__lead">Trasforma la tua PS4 in una console in stile PS5: schermata Home, trofei, screenshot e trucchi, e giochi PS5 da USB, dal disco della PS4 o dal tuo PC.</p>
+        <div class="btn-row"><a data-i18n="t12" class="btn btn--primary" href="https://github.com/blue0x1/EmuFive/releases/latest" target="_blank" rel="noopener">Ottieni EmuFive<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a data-i18n="t13" class="btn btn--secondary" href="#install">Vedi i passi di installazione</a></div>
+      </div>
+      <div class="gcols" aria-label="Giochi che girano su EmuFive" data-i18n-aria="g_label"><div class="gcol"><figure class="gc s-play"><img src="/assets/games/sons-of-sparta.webp" alt="God of War Sons of Sparta" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>God of War Sons of Sparta</b><span>PS4 Pro <em>40 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/castlevania-dominus.webp" alt="Castlevania Dominus Collection" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Castlevania Dominus Collection</b><span>PS4 Pro <em>50–60 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/vampire-survivors.webp" alt="Vampire Survivors" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Vampire Survivors</b><span>PS4 Slim <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/animal-well.webp" alt="Animal Well" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Animal Well</b><span>PS4 Pro <em>42–44 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/minecraft.webp" alt="Minecraft" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Minecraft</b><span>PS4 Slim <em>30–35 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/king-is-watching.webp" alt="The King is Watching" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>The King is Watching</b><span>PS4 Pro <em>55–60 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/mewgenics.webp" alt="Mewgenics" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Mewgenics</b><span>PS4 Pro <em>35–45 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/ultros.webp" alt="Ultros" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Ultros</b><span>PS4 Pro <em>60 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/mundaun.webp" alt="Mundaun" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Mundaun</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/wizard-with-a-gun.webp" alt="Wizard with a Gun" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Wizard with a Gun</b><span>PS4 Pro <em>20–30 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/another-crabs-treasure.webp" alt="Another Crab's Treasure" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Another Crab's Treasure</b><span>PS4 Pro <em>12–17 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/bendy-lone-wolf.webp" alt="Bendy: Lone Wolf" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Bendy: Lone Wolf</b><span>PS4 Pro <em>21 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/human-fall-flat.webp" alt="Human Fall Flat" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Human Fall Flat</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/ship-of-fools.webp" alt="Ship of Fools" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Ship of Fools</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/sons-of-sparta.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>God of War Sons of Sparta</b><span>PS4 Pro <em>40 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/castlevania-dominus.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Castlevania Dominus Collection</b><span>PS4 Pro <em>50–60 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/vampire-survivors.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Vampire Survivors</b><span>PS4 Slim <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/animal-well.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Animal Well</b><span>PS4 Pro <em>42–44 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/minecraft.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Minecraft</b><span>PS4 Slim <em>30–35 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/king-is-watching.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>The King is Watching</b><span>PS4 Pro <em>55–60 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/mewgenics.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Mewgenics</b><span>PS4 Pro <em>35–45 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/ultros.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Ultros</b><span>PS4 Pro <em>60 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/mundaun.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Mundaun</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/wizard-with-a-gun.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Wizard with a Gun</b><span>PS4 Pro <em>20–30 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/another-crabs-treasure.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Another Crab's Treasure</b><span>PS4 Pro <em>12–17 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/bendy-lone-wolf.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Bendy: Lone Wolf</b><span>PS4 Pro <em>21 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/human-fall-flat.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Human Fall Flat</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/ship-of-fools.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Ship of Fools</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure></div><div class="gcol"><figure class="gc s-play"><img src="/assets/games/silksong.webp" alt="Hollow Knight: Silksong" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Hollow Knight: Silksong</b><span>PS4 Pro <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/golfing-over-it.webp" alt="Golfing Over It with Alva Majo" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Golfing Over It with Alva Majo</b><span>PS4 Slim <em data-i18n="g_play">Giocabile</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/blue-prince.webp" alt="Blue Prince" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Blue Prince</b><span>PS4 Pro <em>25 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/crusader-kings-3.webp" alt="Crusader Kings III" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Crusader Kings III</b><span>PS4 Pro <em data-i18n="g_play">Giocabile</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/poppy-playtime-1.webp" alt="Poppy Playtime: Chapter 1" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Poppy Playtime: Chapter 1</b><span>PS4 Pro <em>15–20 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/yin-yang-street.webp" alt="Yin Yang Street" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Yin Yang Street</b><span>PS4 Slim <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/lost-ruins.webp" alt="Lost Ruins" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Lost Ruins</b><span>PS4 Pro <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/jay-silent-bob.webp" alt="Jay and Silent Bob: Chronic Blunt Punch" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Jay and Silent Bob: Chronic Blunt Punch</b><span>PS4 Pro <em>40–60 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/teardown.webp" alt="Teardown" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Teardown</b><span>PS4 Pro <em>18 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/mouse-pi.webp" alt="Mouse P.I. for Hire" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Mouse P.I. for Hire</b><span>PS4 Pro <em>4–22 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/dispatch.webp" alt="Dispatch" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Dispatch</b><span>PS4 Pro <em>35 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/poppy-playtime-4.webp" alt="Poppy Playtime: Chapter 4" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Poppy Playtime: Chapter 4</b><span>PS4 Pro <em>29 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/tekken-3.webp" alt="TEKKEN 3" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>TEKKEN 3</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/christmas-mutilator.webp" alt="Christmas Mutilator" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Christmas Mutilator</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/silksong.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Hollow Knight: Silksong</b><span>PS4 Pro <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/golfing-over-it.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Golfing Over It with Alva Majo</b><span>PS4 Slim <em data-i18n="g_play">Giocabile</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/blue-prince.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Blue Prince</b><span>PS4 Pro <em>25 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/crusader-kings-3.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Crusader Kings III</b><span>PS4 Pro <em data-i18n="g_play">Giocabile</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/poppy-playtime-1.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Poppy Playtime: Chapter 1</b><span>PS4 Pro <em>15–20 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/yin-yang-street.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Yin Yang Street</b><span>PS4 Slim <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/lost-ruins.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Lost Ruins</b><span>PS4 Pro <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/jay-silent-bob.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Jay and Silent Bob: Chronic Blunt Punch</b><span>PS4 Pro <em>40–60 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/teardown.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Teardown</b><span>PS4 Pro <em>18 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/mouse-pi.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Mouse P.I. for Hire</b><span>PS4 Pro <em>4–22 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/dispatch.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Dispatch</b><span>PS4 Pro <em>35 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/poppy-playtime-4.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Poppy Playtime: Chapter 4</b><span>PS4 Pro <em>29 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/tekken-3.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>TEKKEN 3</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/christmas-mutilator.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Christmas Mutilator</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure></div><div class="gcol"><figure class="gc s-play"><img src="/assets/games/pvz-replanted.webp" alt="Plants vs. Zombies: Replanted" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Plants vs. Zombies: Replanted</b><span>PS4 Pro <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/dredge.webp" alt="DREDGE" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>DREDGE</b><span>PS4 Pro <em>30–43 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/wytchwood.webp" alt="Wytchwood" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Wytchwood</b><span>PS4 Pro <em>30 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/iron-lung.webp" alt="Iron Lung" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Iron Lung</b><span>PS4 Pro <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/ninja-gaiden-ragebound.webp" alt="NINJA GAIDEN: Ragebound" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>NINJA GAIDEN: Ragebound</b><span>PS4 Pro <em>53 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/sea-of-stars.webp" alt="Sea of Stars" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Sea of Stars</b><span>PS4 Pro <em>40–60 FPS</em></span></figcaption></figure><figure class="gc s-play"><img src="/assets/games/walking-dead-streets.webp" alt="The Walking Dead: Streets of Survival" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>The Walking Dead: Streets of Survival</b><span>PS4 Pro <em>40–60 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/invincible-vs.webp" alt="Invincible VS" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Invincible VS</b><span>PS4 Pro <em>10–20 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/my-little-puppy.webp" alt="My Little Puppy" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>My Little Puppy</b><span>PS4 Slim <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/hades-2.webp" alt="Hades II" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Hades II</b><span>PS4 Slim <em>20–25 FPS</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/anger-foot.webp" alt="Anger Foot" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Anger Foot</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/steamworld-build.webp" alt="SteamWorld Build" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>SteamWorld Build</b><span>PS4 Slim <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/taxi-chaos-2.webp" alt="Taxi Chaos 2" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Taxi Chaos 2</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs"><img src="/assets/games/stanley-parable.webp" alt="The Stanley Parable: Ultra Deluxe" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>The Stanley Parable: Ultra Deluxe</b><span>PS4 Slim <em>30 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/pvz-replanted.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Plants vs. Zombies: Replanted</b><span>PS4 Pro <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/dredge.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>DREDGE</b><span>PS4 Pro <em>30–43 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/wytchwood.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Wytchwood</b><span>PS4 Pro <em>30 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/iron-lung.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Iron Lung</b><span>PS4 Pro <em>60 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/ninja-gaiden-ragebound.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>NINJA GAIDEN: Ragebound</b><span>PS4 Pro <em>53 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/sea-of-stars.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Sea of Stars</b><span>PS4 Pro <em>40–60 FPS</em></span></figcaption></figure><figure class="gc s-play" aria-hidden="true"><img src="/assets/games/walking-dead-streets.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>The Walking Dead: Streets of Survival</b><span>PS4 Pro <em>40–60 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/invincible-vs.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Invincible VS</b><span>PS4 Pro <em>10–20 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/my-little-puppy.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>My Little Puppy</b><span>PS4 Slim <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/hades-2.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Hades II</b><span>PS4 Slim <em>20–25 FPS</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/anger-foot.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Anger Foot</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/steamworld-build.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>SteamWorld Build</b><span>PS4 Slim <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/taxi-chaos-2.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>Taxi Chaos 2</b><span>PS4 Pro <em data-i18n="g_runs">Funziona</em></span></figcaption></figure><figure class="gc s-runs" aria-hidden="true"><img src="/assets/games/stanley-parable.webp" alt="" width="480" height="275" loading="lazy" decoding="async"><figcaption><b>The Stanley Parable: Ultra Deluxe</b><span>PS4 Slim <em>30 FPS</em></span></figcaption></figure></div></div>
+      </div>
+    </div></div>
+  </section>
+  <section class="section hero--centred home-layouts" id="layouts" aria-labelledby="layouts-h">
+    <div class="wrap">
+      <div class="section-head"><h2 data-i18n="t110" id="layouts-h">Due schermate home. Scegli il layout nuovo o quello vecchio.</h2></div>
+        <div class="hero__window" data-fx="silk-folds" data-fx-seed="17">
+          <div class="shot-tabs" role="tablist" aria-label="Home screen layouts">
+            <button data-i18n="t14" class="shot-tab" type="button" role="tab" aria-selected="true" data-shot="new">Layout nuovo</button>
+            <button data-i18n="t15" class="shot-tab" type="button" role="tab" aria-selected="false" data-shot="legacy">Layout precedente</button>
+          </div>
+          <div class="ly-piece tv">
+            <img data-shot-img="new" src="/assets/home-screen-new.jpg" alt="The new EmuFive home screen on a PS4, with DREDGE selected" width="2048" height="1152" fetchpriority="high" data-source="client" data-subject="EmuFive home screen, new layout">
+            <img data-shot-img="legacy" src="/assets/home-screen-legacy.jpg" alt="The legacy EmuFive home screen on a PS4 Pro, with God of War Sons of Sparta selected" width="1920" height="1080" loading="eager" data-source="client" data-subject="EmuFive home screen, legacy layout" hidden>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-labelledby="features-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="t16" id="features-h">Funzioni. Una Home PS5 sulla tua PS4.</h2>
+        <p data-i18n="t17" class="lead">Tutto ciò che sta intorno ai giochi si usa con il controller, fin dal primo avvio.</p>
+      </div>
+      <div class="grid feats">
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:house" src="/assets/icons/ui-house.svg" alt="" width="24" height="24"><h3 data-i18n="t18">Schermata Home</h3></div>
+          <p data-i18n="t19">Riquadri sopra l'artwork di ogni gioco, con il layout nuovo o quello precedente. Temi Chiaro e Midnight, il tuo colore d'accento, sfere fluttuanti.</p>
+        </article>
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:trophy" src="/assets/icons/ui-trophy.svg" alt="" width="24" height="24"><h3 data-i18n="t20">Profili e trofei</h3></div>
+          <p data-i18n="t21">Fino a 8 profili con avatar animati. Ogni gioco conserva trofei e tempo di gioco, e il tuo profilo mostra un livello trofei.</p>
+        </article>
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:camera" src="/assets/icons/ui-camera.svg" alt="" width="24" height="24"><h3 data-i18n="t22">Screenshot e clip</h3></div>
+          <p data-i18n="t23">PS + Quadrato per un'immagine, PS + Triangolo per una clip fino a 60 minuti. Un codice QR li apre sul tuo telefono.</p>
+        </article>
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:folder-open" src="/assets/icons/ui-folder-open.svg" alt="" width="24" height="24"><h3 data-i18n="t24">Giochi da USB, PS4 o PC</h3></div>
+          <p data-i18n="t25">Una cartella di gioco, o un solo file <code>.zar</code> o <code>.exfat</code>, su una chiavetta USB o sul disco della PS4. Le cartelle e i file <code>.zar</code> funzionano anche da una condivisione Windows o Linux.</p>
+        </article>
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:gamepad-2" src="/assets/icons/ui-gamepad-2.svg" alt="" width="24" height="24"><h3 data-i18n="t26">Menu del tasto PS</h3></div>
+          <p data-i18n="t27">Metti in pausa qualsiasi gioco per riprendere, tornare alla Home, chiuderlo, cambiare il volume o spegnere. Il Centro di controllo è a una pressione.</p>
+        </article>
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:wand-sparkles" src="/assets/icons/ui-wand-sparkles.svg" alt="" width="24" height="24"><h3 data-i18n="t28">Gestore trucchi</h3></div>
+          <p data-i18n="t29">Trucchi dalla HEN Cheats Collection, in file json, shn e mc4, o i tuoi da un'unità USB, attivabili gioco per gioco.</p>
+        </article>
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:monitor" src="/assets/icons/ui-monitor.svg" alt="" width="24" height="24"><h3 data-i18n="t30">Opzioni immagine</h3></div>
+          <p data-i18n="t31">Upscaling FSR 1, rendering a 1920x1080, HDR sui televisori HDR, contatore FPS e overlay delle prestazioni.</p>
+        </article>
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:bluetooth" src="/assets/icons/ui-bluetooth.svg" alt="" width="24" height="24"><h3 data-i18n="t32">Controller e audio</h3></div>
+          <p data-i18n="t33">DualShock 4 via cavo o Bluetooth, con vibrazione e batteria visibile. Si abbinano anche le cuffie Bluetooth.</p>
+        </article>
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:hard-drive" src="/assets/icons/ui-hard-drive.svg" alt="" width="24" height="24"><h3 data-i18n="t34">Salvataggi e shader</h3></div>
+          <p data-i18n="t35">I salvataggi vanno su USB quando chiudi un gioco. Gli shader compilati restano e si spostano da e verso USB.</p>
+        </article>
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:globe" src="/assets/icons/ui-globe.svg" alt="" width="24" height="24"><h3 data-i18n="t36">Internet e YouTube</h3></div>
+          <p data-i18n="t37">Un browser web e l'app TV di YouTube, entrambi con il controller.</p>
+        </article>
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:languages" src="/assets/icons/ui-languages.svg" alt="" width="24" height="24"><h3 data-i18n="t38">8 lingue di menu</h3></div>
+          <p data-i18n="t39">Inglese, arabo, francese, turco, spagnolo, tedesco, italiano e portoghese.</p>
+        </article>
+        <article class="card feat span-3">
+          <div class="feat__top"><img class="feat__ic" data-icon="ui:refresh-cw" src="/assets/icons/ui-refresh-cw.svg" alt="" width="24" height="24"><h3 data-i18n="t40">Aggiornamenti e report di test</h3></div>
+          <p data-i18n="t41">Aggiornamento software installa le nuove versioni da Impostazioni. Segnala un test trasforma i tuoi FPS e le impostazioni in una issue su GitHub.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="parts" aria-labelledby="parts-h">
+    <div class="wrap">
+      <div class="grid grid--top section-head--row">
+        <h2 data-i18n="t42" id="parts-h" class="span-5">Come un gioco PS5 arriva alla tua TV</h2>
+        <p data-i18n="t43" class="span-6 start-7 t-lead muted-ink">PS4 Multiboot avvia Linux da GoldHEN. KytyPS5, compilato per la CPU Jaguar, carica il gioco, riscrive le sue istruzioni CPU esclusive della PS5 e disegna con Vulkan 1.3 sulla GPU della PS4.</p>
+      </div>
+      <div class="panel panel--dg fill">
+        <div class="dg" data-diagram data-dg-play="always"><script type="application/json">{
+          "layout": "lanes", "curve": "curve", "motion": { "cycle": 4, "rest": 0.5, "speed": 0.6 },
+          "alt": "A PS5 game goes into KytyPS5, which splits the work into CPU code rewritten for the Jaguar, graphics through Vulkan on PS4 Mesa, and Linux from PS4 Multiboot, then the picture goes to the TV.",
+          "input": { "label": "Game", "icon": "ui:gamepad-2", "meta": "folder, .zar, .exfat" },
+          "core": { "label": "KytyPS5", "icon": "ui:cpu" },
+          "lanes": [
+            { "label": "CPU code", "icon": "ui:microchip", "meta": "AVX2 to SSE4.2", "done": true },
+            { "label": "Graphics", "icon": "ui:layers", "meta": "Vulkan 1.3, PS4 Mesa", "done": true },
+            { "label": "Linux", "icon": "ui:server", "meta": "PS4 Multiboot", "done": true }
+          ],
+          "output": { "label": "Your TV", "icon": "ui:monitor", "done": true }
+        }</script></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="cpu" aria-labelledby="cpu-h">
+    <div class="wrap">
+      <div data-moment="liquid-type" class="cpu-head">
+        <h2 data-i18n="t44" id="cpu-h" class="mo-lt__type statement">Codice PS5 su una CPU PS4</h2>
+        <p data-i18n="t45" class="t-lead measure">I giochi PS5 usano ovunque AVX2, FMA e BMI2. La Jaguar non ne ha nessuna, così EmuFive riscrive ognuna in codice SSE4.2 e AVX quando un modulo viene caricato.</p>
+      </div>
+      <div class="grid code-pair">
+        <div class="code span-5" role="img" aria-label="One AVX2 instruction from a PS5 game">
+          <p class="code__head"><span data-i18n="c1">Codice del gioco PS5</span><span>AVX2</span></p>
+          <pre><code><span class="c-op">vpaddd</span>  ymm0, ymm1, ymm2</code></pre>
+          <p class="code__foot" data-i18n="c2">Un'istruzione a 256 bit che la Jaguar non sa eseguire diventa cinque che sa eseguire. 287 forme di istruzione di Sons of Sparta sono verificate con quelle reali.</p>
+        </div>
+        <div class="code span-7 start-6" role="img" aria-label="The same addition split into two 128-bit halves the Jaguar can run">
+          <p class="code__head"><span data-i18n="c3">Cosa esegue la Jaguar</span><span data-i18n="c4">due metà da 128 bit</span></p>
+          <pre><code><span class="c-op">vextractf128</span> xmm3, ymm1, 1
+<span class="c-op">vextractf128</span> xmm4, ymm2, 1
+<span class="c-op">vpaddd</span>       xmm0, xmm1, xmm2
+<span class="c-op">vpaddd</span>       xmm3, xmm3, xmm4
+<span class="c-op">vinsertf128</span>  ymm0, ymm0, xmm3, 1</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2" id="install" aria-labelledby="install-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="grid grid--top section-head--row">
+          <h2 data-i18n="t46" id="install-h" class="span-5">Installa EmuFive in 6 passi</h2>
+          <p data-i18n="t47" class="span-6 start-7 muted-ink">Ti servono una PS4 con jailbreak e GoldHEN, un PC con un client FTP, un DualShock 4 e circa 28 GB liberi sulla PS4, o una chiavetta USB da 8 GB o più.</p>
+        </div>
+        <div class="grid steps">
+          <article class="card card--row span-4">
+            <span class="step-top"><span class="step-num">1</span><img class="step-ic" data-icon="ui:download" src="/assets/icons/ui-download.svg" alt="" width="20" height="20"></span>
+            <h3 data-i18n="t48">Scarica PS4 Multiboot</h3>
+            <p data-i18n="t49">Dalla <a class="link" href="https://github.com/blue0x1/ps4-multiboot/releases/latest" target="_blank" rel="noopener">release di PS4 Multiboot</a>, scarica questi quattro file.</p>
+            <div class="panel"><ul class="files">
+              <li><span>bzImage</span></li><li><span>initramfs.cpio.gz</span></li><li><span>bootargs.txt</span></li><li class="is-on"><span>linux-2048mb-gaming.bin</span></li>
+            </ul></div>
+          </article>
+          <article class="card card--row span-4">
+            <span class="step-top"><span class="step-num">2</span><img class="step-ic" data-icon="ui:package" src="/assets/icons/ui-package.svg" alt="" width="20" height="20"></span>
+            <h3 data-i18n="t50">Scarica il sistema EmuFive</h3>
+            <p data-i18n="t51">Dalla <a class="link" href="https://github.com/blue0x1/EmuFive/releases/latest" target="_blank" rel="noopener">release di EmuFive</a>, scarica il sistema. Non cambiarne il nome.</p>
+            <div class="panel"><ul class="files">
+              <li class="is-on"><span>ps5-ps4-rootfs.tar.xz</span><b data-version>1.0.19</b></li>
+              <li><span>ps5-ps4-rootfs.tar.xz.sha256</span> <b data-i18n="f_checksum">checksum</b></li>
+            </ul></div>
+          </article>
+          <article class="card card--row span-4">
+            <span class="step-top"><span class="step-num">3</span><img class="step-ic" data-icon="ui:folder-up" src="/assets/icons/ui-folder-up.svg" alt="" width="20" height="20"></span>
+            <h3 data-i18n="t52">Copia i file via FTP</h3>
+            <p data-i18n="t53">Attiva il server FTP di GoldHEN e copia ogni file nella sua cartella, porta 2121.</p>
+            <div class="panel"><ul class="files files--map">
+              <li><span data-i18n="f_plus2">bzImage + 2 file</span> <b>/data/linux/boot/</b></li>
+              <li><span>rootfs.tar.xz</span> <b>/user/home/</b></li>
+              <li><span>gaming.bin</span> <b>/data/payloads/</b></li>
+            </ul></div>
+          </article>
+        </div>
+      </div>
+      <div class="group">
+      <div class="grid steps">
+        <article class="card card--row span-4">
+          <span class="step-top"><span class="step-num">4</span><img class="step-ic" data-icon="ui:play" src="/assets/icons/ui-play.svg" alt="" width="20" height="20"></span>
+          <h3 data-i18n="t54">Avvia il payload gaming</h3>
+          <p data-i18n="t55">Avvialo dal menu dei payload di GoldHEN. La TV può restare nera per 1 o 2 minuti.</p>
+          <div class="panel"><ul class="files files--menu">
+            <li><span data-i18n="f_payloads">Payload</span></li><li class="is-on"><span>linux-2048mb-gaming.bin</span></li><li><span>linux-2048mb-14.02-gaming.bin</span> <b>FW 14.02</b></li>
+          </ul></div>
+        </article>
+        <article class="card card--row span-4">
+          <span class="step-top"><span class="step-num">5</span><img class="step-ic" data-icon="ui:hard-drive" src="/assets/icons/ui-hard-drive.svg" alt="" width="20" height="20"></span>
+          <h3 data-i18n="t56">Installa dal menu</h3>
+          <p data-i18n="t57">Nel menu di PS4 Multiboot scegli EmuFive, poi installalo sulla PS4 o su una chiavetta USB.</p>
+          <div class="panel"><ul class="files files--menu">
+            <li><span>EmuFive</span></li><li class="is-on"><span data-i18n="f_ins_ps4">Installa sulla PS4</span></li><li><span data-i18n="f_ins_usb">Installa su chiavetta USB</span></li>
+          </ul></div>
+        </article>
+        <article class="card card--row span-4">
+          <span class="step-top"><span class="step-num">6</span><img class="step-ic" data-icon="ui:gamepad-2" src="/assets/icons/ui-gamepad-2.svg" alt="" width="20" height="20"></span>
+          <h3 data-i18n="t58">Aggiungi i tuoi giochi</h3>
+          <p data-i18n="t59">Una cartella di gioco con <code>eboot.bin</code>, o un solo file <code>.zar</code> o <code>.exfat</code>, su USB o sul disco della PS4. Le cartelle e i file <code>.zar</code> funzionano anche da una condivisione del PC.</p>
+          <div class="panel"><ul class="files">
+            <li class="is-on"><span>PS5/Sons of Sparta/</span> <b data-i18n="f_gamefolder">cartella di gioco</b></li><li class="files__sub"><span>eboot.bin</span></li><li class="is-on"><span>PS5/DREDGE.zar</span> <b data-i18n="f_onefile">un solo file</b></li>
+          </ul></div>
+        </article>
+      </div>
+      <div class="grid where">
+        <p data-i18n="t60" class="span-5 where__title">Cartelle dei giochi</p>
+        <ul class="rows span-6 start-7">
+          <li><span data-i18n="t61" class="rows__name">Chiavetta USB</span><p data-i18n="w1">La cartella <code>PS5</code> nella radice della chiavetta. exFAT è il migliore; funziona anche NTFS.</p></li>
+          <li><span data-i18n="t62" class="rows__name">Disco della PS4</span><p data-i18n="w2"><code>/user/home/PS5</code>, copiata con l'FTP di GoldHEN, quando EmuFive è installato sulla PS4.</p></li>
+          <li><span data-i18n="t63" class="rows__name">Un PC</span><p data-i18n="w3">Una cartella condivisa su Windows o Linux. In Impostazioni, attiva Usa i giochi dal PC e connettiti.</p></li>
+        </ul>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="games" aria-labelledby="games-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="grid grid--top section-head--row">
+        <h2 data-i18n="t64" id="games-h" class="span-5">Giochi testati su EmuFive. <span class="muted"><span data-count="works">45</span> funzionano, <span data-count="notyet">22</span> non ancora.</span></h2>
+        <p data-i18n="t65" class="span-6 start-7 muted-ink">Risultati dei giocatori, per console e versione. Hai testato un gioco? <a class="link" href="https://github.com/blue0x1/EmuFive/issues" target="_blank" rel="noopener">Segnalalo nelle issue</a> con il suo title ID e com'è andato.</p>
+      </div>
+      <div class="games fill">
+        <div class="games__bar">
+          <div class="tabs" role="tablist" aria-label="Game results">
+            <button data-i18n="t66" class="tab" type="button" role="tab" aria-selected="true" data-filter="works">Funzionano</button>
+            <button data-i18n="t67" class="tab" type="button" role="tab" aria-selected="false" data-filter="notyet">Non ancora</button>
+            <button data-i18n="t68" class="tab" type="button" role="tab" aria-selected="false" data-filter="all">Tutti</button>
+          </div>
+          <div class="games__find"><label data-i18n="t69" class="t-small muted" for="game-search">Cerca</label>
+          <input data-i18n-placeholder="Nome del gioco" id="game-search" class="games__search" type="search" placeholder="Nome del gioco" autocomplete="off"></div>
+        </div>
+        <div class="games__box ui" aria-label="Game list">
+          <table class="games__table">
+            <thead><tr><th data-i18n="t70">Gioco</th><th data-i18n="t71">Console</th><th data-i18n="t72">Versione</th><th data-i18n="t73">Risultato</th></tr></thead>
+            <tbody id="works">
+<!-- games-works:start -->
+        <tr><td>God of War Sons of Sparta</td><td>PS4 Pro</td><td>1.0.0</td><td>Playable, about 40 FPS and more</td></tr>
+        <tr><td>Hollow Knight: Silksong</td><td>PS4 Pro</td><td>1.0.1</td><td>Playable, 60 FPS</td></tr>
+        <tr><td>Plants vs. Zombies: Replanted</td><td>PS4 Pro</td><td>1.0.4</td><td>Playable, locked 60 FPS</td></tr>
+        <tr><td>Vampire Survivors</td><td>PS4 Slim</td><td>1.0.4</td><td>Playable, stable 60 FPS</td></tr>
+        <tr><td>God of War Sons of Sparta</td><td>PS4 Slim</td><td>1.0.6</td><td>Runs, 20–30 FPS, unstable</td></tr>
+        <tr><td>Golfing Over It with Alva Majo</td><td>PS4 Slim</td><td>1.0.6</td><td>Playable</td></tr>
+        <tr><td>My Little Puppy</td><td>PS4 Slim</td><td>1.0.6</td><td>Runs, 3–15 FPS (20–25 in empty areas)</td></tr>
+        <tr><td>DREDGE</td><td>PS4 Pro</td><td>1.0.18</td><td>Playable, 30–43 FPS</td></tr>
+        <tr><td>Mundaun</td><td>PS4 Pro</td><td>1.0.8</td><td>Runs; colours are wrong (too bright, shifted) and menus stutter</td></tr>
+        <tr><td>Animal Well</td><td>PS4 Pro</td><td>1.0.9</td><td>Playable, 42–44 FPS</td></tr>
+        <tr><td>Teardown</td><td>PS4 Pro</td><td>1.0.18</td><td>Runs, about 18 FPS in game with GPU-shared memory</td></tr>
+        <tr><td>Teardown</td><td>PS4 Slim</td><td>1.0.9</td><td>Runs, about 15 FPS on small maps, 1–4 on large maps</td></tr>
+        <tr><td>Invincible VS</td><td>PS4 Pro</td><td>1.0.18</td><td>Runs, 16–20 FPS standing in a fight, 10–13 in action with stutters (picture sharpness 60%); Conquest is black on the right side</td></tr>
+        <tr><td>Blue Prince</td><td>PS4 Pro</td><td>1.0.10</td><td>Playable, about 25 FPS</td></tr>
+        <tr><td>Wytchwood</td><td>PS4 Pro</td><td>1.0.10</td><td>Playable, stable 30 FPS</td></tr>
+        <tr><td>Hades II</td><td>PS4 Slim</td><td>1.0.10</td><td>Runs, 20–25 FPS in game (10–15 in menus), stutters</td></tr>
+        <tr><td>Minecraft</td><td>PS4 Slim</td><td>1.0.10</td><td>Playable, 30–35 FPS in game (56–60 in menus) with GPU-shared memory off</td></tr>
+        <tr><td>Crusader Kings III</td><td>PS4 Pro</td><td>1.0.10</td><td>Playable</td></tr>
+        <tr><td>Iron Lung</td><td>PS4 Pro</td><td>1.0.12</td><td>Playable, 60 FPS</td></tr>
+        <tr><td>The King is Watching</td><td>PS4 Pro</td><td>1.0.12</td><td>Playable, 55–60 FPS</td></tr>
+        <tr><td>Wizard with a Gun</td><td>PS4 Pro</td><td>1.0.12</td><td>Runs, 20–30 FPS with stutters; a portal glow stays on screen</td></tr>
+        <tr><td>Mouse P.I. for Hire</td><td>PS4 Pro</td><td>1.0.12</td><td>Runs, 4–22 FPS with stutters and crackling sound</td></tr>
+        <tr><td>Anger Foot</td><td>PS4 Pro</td><td>1.0.12</td><td>Runs, about 4 FPS</td></tr>
+        <tr><td>Another Crab&#x27;s Treasure</td><td>PS4 Pro</td><td>1.0.15</td><td>Runs, 12–17 FPS; graphics artifacts stay on screen</td></tr>
+        <tr><td>Dispatch</td><td>PS4 Pro</td><td>1.0.15</td><td>Runs, about 35 FPS (45 in the menu), no sound; drops to 11 FPS in fights, then runs out of memory</td></tr>
+        <tr><td>SteamWorld Build</td><td>PS4 Slim</td><td>1.0.15</td><td>Runs, 6–10 FPS; the first start takes about 40 min, later ones about 17 min with Keep compiled shaders</td></tr>
+        <tr><td>Bendy: Lone Wolf</td><td>PS4 Pro</td><td>1.0.17</td><td>Runs, about 21 FPS; some areas are white</td></tr>
+        <tr><td>Poppy Playtime: Chapter 1</td><td>PS4 Pro</td><td>1.0.17</td><td>Playable to the end, 15–20 FPS with the speed settings on</td></tr>
+        <tr><td>NINJA GAIDEN: Ragebound</td><td>PS4 Pro</td><td>1.0.17</td><td>Playable, 53 FPS</td></tr>
+        <tr><td>Poppy Playtime: Chapter 4</td><td>PS4 Pro</td><td>1.0.17</td><td>Runs, about 29 FPS (7–55)</td></tr>
+        <tr><td>Taxi Chaos 2</td><td>PS4 Pro</td><td>1.0.18</td><td>Runs, about 10 FPS (1–26) with the speed settings on; too slow to play</td></tr>
+        <tr><td>Human Fall Flat</td><td>PS4 Pro</td><td>1.0.17</td><td>Runs, slow (tested without the speed settings)</td></tr>
+        <tr><td>TEKKEN 3</td><td>PS4 Pro</td><td>1.0.17</td><td>Runs, slow in one test; didn&#x27;t start in another</td></tr>
+        <tr><td>Mewgenics</td><td>PS4 Pro</td><td>1.0.17</td><td>Playable, 35–45 FPS in game with GPU-shared memory off (drops to about 9 at times); crashes after Play with it on</td></tr>
+        <tr><td>Yin Yang Street</td><td>PS4 Slim</td><td>1.0.17</td><td>Playable, 60 FPS</td></tr>
+        <tr><td>The Stanley Parable: Ultra Deluxe</td><td>PS4 Slim</td><td>1.0.17</td><td>Runs, about 30 FPS (5–57)</td></tr>
+        <tr><td>Ultros</td><td>PS4 Pro</td><td>1.0.17</td><td>Playable, 60 FPS</td></tr>
+        <tr><td>Lost Ruins</td><td>PS4 Pro</td><td>1.0.17</td><td>Playable, 60 FPS with drops into the 50s</td></tr>
+        <tr><td>Ship of Fools</td><td>PS4 Pro</td><td>1.0.17</td><td>Runs, 25–31 FPS</td></tr>
+        <tr><td>Sea of Stars</td><td>PS4 Pro</td><td>1.0.17</td><td>Playable, 40–60 FPS</td></tr>
+        <tr><td>Christmas Mutilator</td><td>PS4 Pro</td><td>1.0.17</td><td>Runs, 5–12 FPS</td></tr>
+        <tr><td>The Walking Dead: Streets of Survival</td><td>PS4 Pro</td><td>1.0.17</td><td>Playable, 40–60 FPS</td></tr>
+        <tr><td>Jay and Silent Bob: Chronic Blunt Punch</td><td>PS4 Pro</td><td>1.0.17</td><td>Playable, 40–60 FPS with small stutters</td></tr>
+        <tr><td>Castlevania Dominus Collection</td><td>PS4 Pro</td><td>1.0.18</td><td>Playable, 50–60 FPS</td></tr>
+        <tr><td>Triangle Strategy</td><td>PS4 Pro</td><td>1.0.17</td><td>Runs, 5–10 FPS</td></tr>
+<!-- games-works:end -->
+            </tbody>
+            <tbody id="notyet" hidden>
+<!-- games-notyet:start -->
+        <tr><td>DRAGON BALL: Sparking! ZERO</td><td>PS4 Pro</td><td>1.0.10</td><td>Shows the EULA and online screens, then the GPU stops</td></tr>
+        <tr><td>Hello Neighbor</td><td>PS4 Pro</td><td>1.0.4</td><td>Stops at start (mesh shaders)</td></tr>
+        <tr><td>Need for Speed Unbound</td><td>PS4 Slim</td><td>1.0.17</td><td>Crashes at start (unsupported depth copy); reaches the title screen only with test patches</td></tr>
+        <tr><td>V Rising</td><td>PS4 Pro</td><td>1.0.8</td><td>Crashes at start</td></tr>
+        <tr><td>Serious Sam 4</td><td>PS4 Slim</td><td>1.0.10</td><td>Closes at start (online services)</td></tr>
+        <tr><td>Serious Sam: Siberian Mayhem</td><td>PS4 Slim</td><td>1.0.9</td><td>Closes at start (online services)</td></tr>
+        <tr><td>The Long Dark</td><td>PS4 Slim</td><td>1.0.10</td><td>Stuck on its intro video, no menu</td></tr>
+        <tr><td>Wobbly Life</td><td>PS4 Pro</td><td>1.0.12</td><td>Menu at 4–60 FPS, then crashes</td></tr>
+        <tr><td>Astro Bot</td><td>PS4 Pro</td><td>1.0.12</td><td>Stuck on the loading screen after picking a save, then runs out of memory</td></tr>
+        <tr><td>Bionic Bay</td><td>PS4 Pro</td><td>1.0.12</td><td>Crashes at start (unsupported screen format)</td></tr>
+        <tr><td>Digging a Hole</td><td>PS4 Pro</td><td>1.0.12</td><td>Only the UI shows (mesh shaders); crashes at start with GPU-shared memory on</td></tr>
+        <tr><td>Rat Shaker</td><td>PS4 Pro</td><td>1.0.12</td><td>Not enough memory at start</td></tr>
+        <tr><td>Reanimal</td><td>PS4 Pro</td><td>1.0.15</td><td>Menu at 11–15 FPS, runs out of memory when a new game loads</td></tr>
+        <tr><td>Tokyo Xtreme Racer</td><td>PS4 Slim</td><td>1.0.17</td><td>Crashes at start</td></tr>
+        <tr><td>Ghostrunner 2</td><td>PS4 Slim</td><td>1.0.17</td><td>Menu works; in game the screen is black, or very slow with GPU-shared memory off</td></tr>
+        <tr><td>METAL GEAR SOLID: Peace Walker - Master Collection</td><td>PS4 Slim</td><td>1.0.17</td><td>The launcher works; crashes when the game starts (GPU driver)</td></tr>
+        <tr><td>The Adventures of Elliot: The Millennium Tales</td><td>PS4 Pro</td><td>1.0.17</td><td>Reaches the start menu with GPU-shared memory off; the PS4 freezes after the first loading screen of a new game</td></tr>
+        <tr><td>Rayman Legends Retold</td><td>PS4 Slim</td><td>1.0.17</td><td>Stops at start (unsupported compute shader)</td></tr>
+        <tr><td>Horizon Call of the Mountain</td><td>PS4 Pro</td><td>1.0.17</td><td>Can&#x27;t run: it needs PS VR2</td></tr>
+        <tr><td>Balatro</td><td>PS4 Slim</td><td>1.0.17</td><td>Stops at start (unsupported audio format)</td></tr>
+        <tr><td>LEGO Star Wars II: The Original Trilogy</td><td>PS4 Slim</td><td>1.0.17</td><td>Stops at start (GPU buffer fill out of range)</td></tr>
+        <tr><td>Castlevania: Belmont&#x27;s Curse</td><td>PS4 Pro</td><td>1.0.17</td><td>Stuck on the loading screen</td></tr>
+<!-- games-notyet:end -->
+            </tbody>
+          </table>
+          <p data-i18n="t74" class="games__none" hidden>Nessun gioco corrisponde alla ricerca.</p>
+        </div>
+        <div class="games__pages"><button data-i18n="t75" class="tab" type="button" data-page="-1">Pagina precedente</button><span class="t-small muted" data-page-label>Page 1</span><button data-i18n="t76" class="tab" type="button" data-page="1">Pagina successiva</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="changelog" aria-labelledby="changelog-h">
+    <div class="wrap">
+      <div class="grid grid--top section-head--row">
+        <h2 data-i18n="t77" id="changelog-h" class="span-5">Novità. <span class="muted"><span data-release-count>19</span> versioni dal 9 novembre 2026.</span></h2>
+        <p data-i18n="t78" class="span-6 start-7 muted-ink">Aggiorna dalla console in Impostazioni, Sistema, Aggiornamento software. Le nuove installazioni usano il file di sistema dell'ultima versione.</p>
+      </div>
+      <div class="log fill">
+        <div class="log__list" role="tablist" aria-label="Releases" id="release-list">
+          <button class="log__item" type="button" role="tab" aria-selected="true">1.0.19</button>
+        </div>
+        <article class="log__notes ui" id="release-notes" role="tabpanel" tabindex="0">
+          <p class="log__date">26 December 2026</p>
+          <p class="log__title">EmuFive 1.0.19: your own cheats, and safer ones</p>
+          <ul>
+            <li>Your own cheat files: make a folder PS5-cheats on the USB drive, put .json, .shn or .mc4 files in it, then open Cheats, the game, Add a cheat file from USB.</li>
+            <li>Safer cheats: games with cheats run locked in, so a cheat can't run commands, use the internet or read your files. Only add files from people you trust.</li>
+            <li>Picture sharpness for every game (in the game's settings): lower runs faster and needs less memory.</li>
+          </ul>
+          <a class="link" href="https://github.com/blue0x1/EmuFive/releases/latest" data-release-link target="_blank" rel="noopener">Read the release on GitHub</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="help" aria-labelledby="help-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-4">
+          <h2 data-i18n="t79" id="help-h">Domande</h2>
+          <p data-i18n="t80" class="muted-ink">Le soluzioni ai problemi segnalati, e come salvare i log, sono nella guida alla risoluzione dei problemi.</p>
+          <p><a data-i18n="t81" class="link" href="https://github.com/blue0x1/EmuFive/blob/main/TROUBLESHOOTING.md" target="_blank" rel="noopener">Leggi la guida alla risoluzione dei problemi</a></p>
+        </div>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3 data-i18n="t82">Quale payload avvio?</h3><p data-i18n="t83">Il payload gaming, <code>linux-2048mb-gaming.bin</code> (sul firmware 14.02, <code>linux-2048mb-14.02-gaming.bin</code>). Tutti i file di PS4 Multiboot vengono dalla stessa release.</p></div>
+          <div class="faq__item"><h3 data-i18n="t84">La TV resta nera. È normale?</h3><p data-i18n="t85">Per 1 o 2 minuti dopo il payload, sì. Ancora nera dopo il menu? Aggiungi <code>emufive.mode=1920x1080@60</code> a <code>bootargs.txt</code>.</p></div>
+          <div class="faq__item"><h3 data-i18n="t86">Può avviare file .pkg?</h3><p data-i18n="t87">No. Estrai prima il gioco: una cartella con <code>eboot.bin</code> e <code>sce_sys</code>. EmuFive avvia anche un file ZArchive <code>.zar</code>, o un'immagine <code>.exfat</code> da una chiavetta USB o dal disco della PS4.</p></div>
+          <div class="faq__item"><h3 data-i18n="t88">Quali console funzionano?</h3><p data-i18n="t89">La PS4, la Slim e la Pro. La Pro è più veloce; la tabella mostra da quale console viene ogni risultato.</p></div>
+          <div class="faq__item"><h3 data-i18n="t90">Dov'è il log dell'emulatore?</h3><p data-i18n="t91">In <code>~/kytyps5.log</code>. Accedi come <code>ps5</code> / <code>ps5</code> via SSH o su tty2.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--statement" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 data-i18n="t92" id="close-h">Ottieni EmuFive <span data-version>1.0.19</span></h2>
+        <p data-i18n="t93" class="t-small muted">Libero e open source con licenza GPL-2.0. Richiede PS4 Multiboot e il payload gaming.</p>
+      </div>
+      <a data-i18n="t94" class="btn btn--primary btn--close" href="https://github.com/blue0x1/EmuFive/releases/latest" target="_blank" rel="noopener">Ottieni EmuFive<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><img class="logo-img" src="/assets/emufive-logo.png" alt="EmuFive" width="1498" height="352"></a>
+          <p data-i18n="t95" class="footer__lede">Un emulatore PS5 per PS4, di <a class="lede-link" href="https://github.com/blue0x1" target="_blank" rel="noopener">Chokri Hammedi (blue0x1)</a>.</p>
+        </div>
+        <div class="span-2 footer__col"><h3 data-i18n="t96">Progetto</h3><ul><li><a data-i18n="t97" href="https://github.com/blue0x1/EmuFive" target="_blank" rel="noopener">Codice sorgente</a></li><li><a data-i18n="t98" href="https://github.com/blue0x1/EmuFive/releases" target="_blank" rel="noopener">Release</a></li><li><a data-i18n="t99" href="https://github.com/blue0x1/EmuFive/issues" target="_blank" rel="noopener">Issue</a></li></ul></div>
+        <div class="span-2 footer__col"><h3 data-i18n="t100">Guide</h3><ul><li><a data-i18n="t101" href="#install">Installa</a></li><li><a data-i18n="t102" href="https://github.com/blue0x1/EmuFive/blob/main/TROUBLESHOOTING.md" target="_blank" rel="noopener">Risoluzione dei problemi</a></li><li><a data-i18n="t103" href="https://github.com/blue0x1/EmuFive#building" target="_blank" rel="noopener">Compilazione</a></li></ul></div>
+        <div class="span-2 footer__col"><h3 data-i18n="t104">Usa</h3><ul><li><a href="https://github.com/blue0x1/ps4-multiboot" target="_blank" rel="noopener">PS4 Multiboot</a></li><li><a href="https://github.com/KytyPS5/KytyPS5" target="_blank" rel="noopener">KytyPS5</a></li><li><a href="https://github.com/InoriRus/Kyty" target="_blank" rel="noopener">Kyty</a></li><li><a href="https://mesa3d.org" target="_blank" rel="noopener">Mesa</a></li></ul></div>
+        <div class="span-2 footer__col"><h3 data-i18n="t105">Supporto</h3><p class="support__note" data-i18n="t113">EmuFive è gratuito e lo sarà sempre. Il tuo supporto lo fa andare avanti.</p><p class="support__gh"><a href="https://github.com/sponsors/blue0x1" target="_blank" rel="noopener">GitHub Sponsors</a></p><p class="btc">BTC<br><a href="bitcoin:bc1qurykr6wjwsajpatrsyhmvutz3xy526jumncm4l" class="btc__qr"><img src="/assets/btc-qr.svg" alt="QR code for the Bitcoin address bc1qurykr6wjwsajpatrsyhmvutz3xy526jumncm4l" width="120" height="120" loading="lazy"></a><code>bc1qurykr6wjwsajpatrsyhmvutz3xy526jumncm4l</code></p></div>
+      </div>
+      <nav class="footer__langs" aria-label="Language"><span data-i18n-lang>Language</span><ul><li><a data-lang-link href="/?lang=en" hreflang="en" lang="en">English</a></li><li><a data-lang-link href="/ar/" hreflang="ar" lang="ar">العربية</a></li><li><a data-lang-link href="/zh-CN/" hreflang="zh-CN" lang="zh-CN">中文</a></li><li><a data-lang-link href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a data-lang-link href="/es/" hreflang="es" lang="es">Español</a></li><li><a data-lang-link href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a data-lang-link href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a data-lang-link href="/pt-BR/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a data-lang-link href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li></ul></nav>
+      <div class="footer__legal">
+        <span data-i18n="t106">© 2026 Chokri Hammedi. GPL-2.0. EmuFive non contiene software di sistema PS5 né giochi: usa solo giochi che possiedi e che hai estratto tu.</span>
+        <span data-i18n="t107">PlayStation è un marchio di Sony Interactive Entertainment. EmuFive non è affiliato a Sony.</span>
+        <span data-i18n="t109">Le immagini dei giochi vengono dalla loro pagina Steam o PlayStation Store e appartengono ai rispettivi proprietari.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a class="to-top" href="#top" aria-label="Torna su" data-i18n-aria="t111"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+<nav class="actionbar" aria-label="Quick actions">
+  <a data-i18n="t108" class="btn btn--primary" href="https://github.com/blue0x1/EmuFive/releases/latest" target="_blank" rel="noopener">Ottieni EmuFive</a>
+</nav>
+
+<script type="module" src="/assets/system.js"></script>
+<script type="module" src="/assets/motion/motion.js"></script>
+<script type="module" src="/assets/layout/layout.js"></script>
+<script type="module" src="/assets/diagrams/mount.js?v=4dc3501d"></script>
+<script type="module" src="/site.js?v=81a6acc7"></script>
+</body>
+</html>

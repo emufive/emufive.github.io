@@ -1,0 +1,142 @@
+[
+ {
+  "tag": "1.0.19",
+  "name": "v1.0.19",
+  "date": "2026-12-26T03:44:43Z",
+  "body": "## EmuFive 1.0.19: your own cheats, and safer ones\n\n### What's new\n- **Your own cheat files.** Make a folder `PS5-cheats` on the USB drive and put `.json`, `.shn` or `.mc4` files in it. Then open Cheats, the game, Add a cheat file from USB. (Turn the cheat manager on in Settings, Games.)\n- **Safer cheats.** With the cheat manager on, games run locked in: a cheat can't run commands, use the internet or read your files. Online play is off for a game while its cheats are on. The first start of each game takes longer, as its shaders are made again.\n- **Picture sharpness for every game** (in the game's settings): 60%, 80% or 100% of the 3D picture in Unreal games, 1080p or 4K in the others. Lower runs faster and needs less memory. Please report how it goes in your games.\n\nA bad cheat can still crash its game or spoil that game's saves. Only add files from people you trust, and back up your saves first.\n\n### Update\nSettings, System, Software update. The PS4 asks to restart at the end: cheats work again after that restart.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.19"
+ },
+ {
+  "tag": "1.0.18",
+  "name": "v1.0.18",
+  "date": "2026-12-25T08:11:40Z",
+  "body": "## EmuFive 1.0.18: faster 3D games\n\n### What's new\n- 3D games run faster. On a PS4 Pro:\n\n| Game | Before | 1.0.18 |\n|---|---|---|\n| DREDGE | 13 to 28 FPS | 30 to 43 FPS |\n| Teardown | 9 to 12 FPS | about 18 FPS |\n| Invincible VS | 4 to 5 FPS | 16 to 20 FPS standing in a fight, 10 to 13 in action |\n\n- Picture sharpness for Unreal games (60%, 80% or 100%, in the game's settings): lower is faster and needs less memory. The Invincible VS numbers are at 60%.\n- The home screen starts faster, and games and backgrounds change faster.\n- Cheats can be turned on and off during a game (PS button, Cheats).\n- Memory is freed after a game closes.\n- New, please report how it goes: games as `.exfat` images (USB drive and PS4 drive), and Skip mesh draws in a game's settings, for games that hang on PS5 mesh shaders.\n\nKnown: in Invincible VS, fights can take a few minutes to load, and Conquest is black when he stands on the right side.\n\n### Update\nSettings, System, Software update. The PS4 asks to restart at the end.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.18"
+ },
+ {
+  "tag": "1.0.17",
+  "name": "v1.0.17",
+  "date": "2026-11-27T01:21:08Z",
+  "body": "## EmuFive 1.0.17: themes, animated avatars and a new-look browser\n\n### What's new\n- The Light and Midnight themes now work in the new home screen layout and all its pages, and the on-screen keyboard follows the theme too.\n- Share opens at once (it took over ten seconds) and its text is readable in every theme.\n- Animated avatars: animated emoji, or your own photos and GIFs from a USB drive or the PC's shared folder (My pictures; GIFs move). Settings, Appearance can stop the movement.\n- The Internet browser has the new look, in your theme and accent color.\n- Cartoon and photo avatars that fail to load are replaced by new ones.\n\n### Update\nSettings, System, Software update. No restart needed: the home screen reloads by itself.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n\nAnimated emoji: Noto Emoji by Google (CC BY 4.0).\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.17"
+ },
+ {
+  "tag": "1.0.16",
+  "name": "v1.0.16",
+  "date": "2026-11-26T18:58:16Z",
+  "body": "## EmuFive 1.0.16: a new PS5-style home screen\n\n### What's new\n- A new home screen look, now the default: the game tiles at the top and the chosen game's art below, in your Appearance accent color. The old layout stays as Aurora (legacy) in Settings, Appearance.\n- A profile page (select your picture at the top) with your trophy level, notifications, games and trophies; a Control Center on the PS button; a Game Library with tabs for All games, PS4 drive, USB drive and PC; a page for cheats.\n- YouTube in Media, with its TV interface for the controller.\n- Saves can be backed up to the USB drive by themselves when a game closes (Settings, Saves), and backups now include KytyPS5's saves and trophies of all profiles.\n- Compiled shaders can be exported to and imported from a USB drive, so games load faster the first time on another PS4 of the same model. Your own covers can be imported from a `PS5-covers` folder.\n- KytyPS5 moves to upstream 93cce66: PS5 mesh draws run as compute on the PS4, smoother interpolation, and a fix for games that waited for good on the GPU (Invincible VS \"GameThread timed out\"). New per-game setting Garlic GPU memory, off by default.\n- Shaders Mesa cannot build are saved, and Copy logs to USB includes them (#76).\n\n### Update\nSettings, System, Software update. The PS4 asks to restart at the end, since the session changed.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.16"
+ },
+ {
+  "tag": "1.0.15",
+  "name": "v1.0.15",
+  "date": "2026-11-23T01:48:50Z",
+  "body": "## EmuFive 1.0.15: faster 3D games, Report a test, crash reports\n\n### What's new\n- Faster 3D games: two new speed settings, GPU submit thread and Fewer memory traps, are on for all games (Settings, Games). Another Crab's Treasure went from 4–10 to 12–17 FPS. Each can be turned off for one game in its OPTIONS menu; Teardown starts with both off, since it runs faster without them.\n- Report a test, in a game's menu: a card with the FPS, console and settings, and a QR code that opens a ready GitHub issue on your phone.\n- A game that stops with an error saves a crash report with its log (in `~/PS5-reports`, and `PS5-logs` on the USB drive).\n- A notice says to save your game when memory is almost full.\n- A USB game can be copied to the EmuFive disk, and deleted from it again, from its menu.\n- New game settings: Tell the game the TV is 1080p, FSR 1 upscaling, and Simulated PSN sign-in.\n- Compatibility badges (Works, Slow, Doesn't work) on game tiles, off by default (Settings, Appearance).\n- Fixed: the play time list in Settings, Games could not be reached; a PS4 Pro or Slim was shown as the wrong model.\n\n### Update\nSettings, System, Software update. No restart needed: the home screen starts again by itself.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.15"
+ },
+ {
+  "tag": "1.0.14",
+  "name": "v1.0.14",
+  "date": "2026-11-22T20:40:03Z",
+  "body": "## EmuFive 1.0.14: more PS5 CPU instructions, memory stall close, smaller home screen\n\n### What's new\n- Fixed: games that stopped on the PS5 CPU's ADX instructions (`ADCX`, `ADOX`), such as Invincible VS and Dispatch (#64). The PS4's CPU doesn't have them, so EmuFive now replaces them.\n- More PS5 CPU instructions work on the PS4: `RDRAND`, `RDSEED`, `CLFLUSHOPT`, `CLWB`, `CLZERO`, `RDPRU`, `RDFSBASE` and `RDGSBASE`.\n- When the PS4 runs so low on memory that it stalls (under 64 MB free for a minute), the game is closed with a memory message, instead of the PS4 freezing.\n- The home screen uses less memory (about 170 MB less at 4K), leaving more for games.\n- Fixed: black blocks in canvas games in Internet (#74).\n\n### Update\nSettings, System, Software update. No restart needed: the home screen starts again by itself.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.14"
+ },
+ {
+  "tag": "1.0.13",
+  "name": "v1.0.13",
+  "date": "2026-11-21T11:40:41Z",
+  "body": "## EmuFive 1.0.13: cheat manager, Internet and keyboard fixes, .zar art\n\n### What's new\n- Cheat manager. Turn it on in Settings, Games, and a Cheats tile shows on the home screen. It downloads the PS5 cheats of the [HEN Cheats Collection](https://github.com/TeeKay87/HEN-Cheats-Collection) and lists your games that have cheats for their version. Pick the cheats you want; they are applied when the game starts. A game's menu shows how many are on.\n- Fixed: checkered blocks on web pages in Internet (#61).\n- Keyboard: R1 is Shift, L1 is Space, and Shift twice is caps lock (#61).\n- `.zar` games show their name, icon and background on the home screen (#54).\n\n### Update\nSettings, System, Software update. No restart needed: the home screen starts again by itself.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n\n### Credits\nCheats: the HEN Cheats Collection by TeeKay87 and the cheat makers named in each file.\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.13"
+ },
+ {
+  "tag": "1.0.12",
+  "name": "v1.0.12",
+  "date": "2026-11-19T11:29:35Z",
+  "body": "## EmuFive 1.0.12: no more black screen with `emufive.mode=`\n\n### What's new\n- **Fixed: a black screen with `emufive.mode=` in `bootargs.txt`** (PS4 Multiboot #10). EmuFive set the TV's 1080p mode, then its home screen switched to another 1920x1080 mode (59.96 Hz, 173 MHz) that isn't one of the TV's modes, and some TVs show nothing with it. The home screen now keeps the mode EmuFive set. Checked on a PS4 Pro at 1080p and at 4K.\n\n### Update\nSettings, System, Software update. No restart needed: the home screen starts again by itself.\n\nIf your screen is black because of `emufive.mode=`, remove it from `bootargs.txt` first, update, then add it back.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.12"
+ },
+ {
+  "tag": "1.0.11",
+  "name": "v1.0.11",
+  "date": "2026-11-19T10:29:57Z",
+  "body": "## EmuFive 1.0.11: Teardown's large maps no longer close EmuFive\n\n### What's new\n- **Fixed: EmuFive closed with \"unsupported buffer readback from an asynchronous GPU completion\"** when GPU-shared memory was on (Teardown's large maps on a PS4 Slim, #21). When the GPU finishes work, EmuFive writes a \"done\" marker into the game's memory. When that page was write-protected, the write needed the GPU thread while it could be waiting for the writer. Such markers are now written by the GPU thread.\n- **A new emulator build** (KytyPS5 589bd14 with EmuFive patches 0001–0035).\n\nLarge maps still load slowly when they fill the PS4's RAM.\n\n### Update\nSettings, System, Software update. No restart needed.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.11"
+ },
+ {
+  "tag": "1.0.10",
+  "name": "v1.0.10",
+  "date": "2026-11-18T17:55:49Z",
+  "body": "## EmuFive 1.0.10: cleaner 3D games, Wytchwood fix, screen mode\n\n### What's new\n- **No more white dashes and stale pixel blocks in 3D games** (Blue Prince). The PS4 GPU's colour fast clears and its depth and MSAA compression left 8×8-pixel blocks behind when a game read an image back; EmuFive now turns them off. Blue Prince is playable on a PS4 Pro at about 25 FPS.\n- **Wytchwood: no more full-screen noise near objects you can interact with.** A new full-screen mask the game reads before drawing it held leftover bytes from other images; it now starts full. Wytchwood is playable on a PS4 Pro at a stable 30 FPS.\n- **Screen mode setting for TVs that show a black screen.** EmuFive used the TV's preferred mode, which some TVs offer although the PS4 can't send it (black screen after the PS4 Multiboot menu). Add `emufive.mode=1920x1080@60` to the line in `/data/linux/boot/bootargs.txt` (keep `video=HDMI-A-1:1920x1080@60D` too).\n- **A new emulator build** (KytyPS5 589bd14 with EmuFive patches 0001–0034).\n\n### Update\nSettings, System, Software update. The PS4 asks to restart after it.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.10"
+ },
+ {
+  "tag": "1.0.9",
+  "name": "v1.0.9",
+  "date": "2026-11-18T07:47:25Z",
+  "body": "## EmuFive 1.0.9: faster 3D games, video clips, game info\n\n### What's new\n- **3D games run much faster.** New GPU-shared game memory puts game memory where the PS4's GPU reads and writes it in place, so buffers are no longer copied, tracked page by page, or read back. Teardown on a PS4 Pro: the menu scene went from 2.1 to 7 FPS, and in game it runs at 9–12 FPS (about 20 in light scenes). It is on by default; if a game hangs or runs out of memory, turn it off in Settings > Games > GPU-shared game memory.\n- **Fixes:** Teardown's crash in the main menu (it writes GPU commands from shaders), two crashes in long sessions, and a hang in Invincible VS.\n- **Video clips.** PS + Triangle starts recording, in a game too, and PS + Triangle again stops it (720p or 1080p at 30 FPS, with sound, up to 60 minutes). Clips are saved on the PS4 (`~/Videos`) or in `PS5-videos` on a USB drive (Settings > Storage). Media shows and plays them, and Share sends them to your phone like screenshots. The PS4's video encoder can't be used under Linux, so the CPU encodes: about one core for 720p.\n- **Game info.** OPTIONS on a game, then Game info: title ID, content ID, region, version, age rating, required system software, SDK, size on the drive and more.\n- **A new emulator build** (KytyPS5 589bd14 with EmuFive patches 0001–0033).\n- **Menus** in every language have the new text, and the README lists the games that work and those that don't yet, with the EmuFive version they were tested on.\n\n### Teardown and other big games\nThey still need the GPU to be allowed up to 5 GB of system RAM: use the `bootargs.txt` of [PS4 Multiboot v1.5.0-beta-5](https://github.com/blue0x1/ps4-multiboot/releases/tag/v1.5.0-beta.5) (see the 1.0.8 notes).\n\n### Update\nSettings, System, Software update. The update also installs ffmpeg for video clips (downloaded with apt), and the PS4 asks to restart after it.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.9"
+ },
+ {
+  "tag": "1.0.8",
+  "name": "v1.0.8",
+  "date": "2026-11-16T08:11:24Z",
+  "body": "## EmuFive 1.0.8: big games run much faster\n\n### What's new\n- **Games with very large buffers run much faster.** 1.0.7 uploaded every recently used buffer whole each frame, which for a game like Teardown meant over 3 GB per frame. Now only small buffers (up to 4 MB) are uploaded that way; large ones are tracked by page again. Teardown on a PS4 Pro went from under 1 FPS to about 2.4 FPS. DREDGE keeps its 1.0.7 speed and clean sound.\n- **A new emulator build** (KytyPS5 589bd14 with EmuFive patches 0001–0032).\n\n### Teardown and other big games: more GPU memory\nTeardown also needs the GPU to be allowed up to 5 GB of system RAM, or it stops with GPU out of memory. Use the `bootargs.txt` of [PS4 Multiboot v1.5.0-beta-5](https://github.com/blue0x1/ps4-multiboot/releases/tag/v1.5.0-beta.5) (copy it to `/data/linux/boot/` over FTP), or add `amdgpu.gttsize=5120 ttm.pages_limit=1310720` to the end of the line in your own.\n\n### Update\nSettings, System, Software update. No restart is needed. Coming from 1.0.6 or earlier, it installs 1.0.7 first, which also updates the PS4 Mesa (see the 1.0.7 notes).\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New install\nCopy `ps5-ps4-rootfs.tar.xz` from this release to `/user/home/` and install it from the PS4 Multiboot menu. It has 1.0.8 and the new PS4 Mesa built in.\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.8"
+ },
+ {
+  "tag": "1.0.7",
+  "name": "v1.0.7",
+  "date": "2026-11-16T05:38:59Z",
+  "body": "## EmuFive 1.0.7: faster games, smooth cover changes\r\n\r\n### What's new\r\n- **Faster games.** The emulator uploads buffers to the GPU in batches and waits on it less often. DREDGE on a PS4 Pro went from about 12 to 13–28 FPS, and 44–50 FPS in lighter views, and its sound no longer crackles.\r\n- **A new emulator build** (KytyPS5 589bd14 with EmuFive patches 0001–0031): better memory use, GPU caches and shader translation, on top of the speed-ups above.\r\n- **Smooth cover changes on the home screen.** Moving between games now changes the cover smoothly. Pick the effect in Settings, Appearance, Motion, Cover change. There are 11: fade, slide, zoom, wipe, dark, parallax, blinds, doors, push, iris and pixelate.\r\n- **New PS4 Mesa.** The update installs the PS4 Mesa of PS4 Multiboot v1.5.0-beta-4, which is needed for all 4 GPU engines on the PS4 Pro (below).\r\n\r\n### Update\r\n1. Optional: copy `ps4-mesa.tar.xz` from [PS4 Multiboot v1.5.0-beta-4](https://github.com/blue0x1/ps4-multiboot/releases/tag/v1.5.0-beta.4) to `/user/home/` over FTP. The update takes it from there; without it, the PS4 needs to be online and downloads it (about 45 MB).\r\n2. Settings, System, Software update. No restart is needed.\r\n\r\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\r\n\r\n### New install\r\nCopy `ps5-ps4-rootfs.tar.xz` from this release to `/user/home/` and install it from the PS4 Multiboot menu. It has 1.0.7 and the new PS4 Mesa built in.\r\n\r\n### PS4 Pro: all 4 GPU engines\r\nPS4 Multiboot v1.5.0-beta-4 has a new `linux-2048mb.bin` that switches the PS4 Pro GPU to all 4 shader engines before Linux starts (about twice the GPU compute). Use it only with EmuFive 1.0.7 or newer: with the Mesa of earlier versions, games hang the GPU in that mode. Games that wait on the GPU get the most from it. The kernel (`bzImage`) is not part of EmuFive: it comes from PS4 Multiboot, in `/data/linux/boot/`.\r\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.7"
+ },
+ {
+  "tag": "1.0.6",
+  "name": "v1.0.6",
+  "date": "2026-11-14T01:48:09Z",
+  "body": "EmuFive 1.0.6\r\n\r\n- Improved: the home screen uses much less CPU while nobody uses it (at 4K about a third of one core, it was a whole core), so the PS4 runs cooler and quieter. Using it is as smooth as before.\r\n\r\nTo update: Settings, System, Software update. No restart is needed.\r\nFrom 1.0.3 or earlier, start the update once by hand as the README's changelog says.\r\nNew installs use the `ps5-ps4-rootfs.tar.xz` of this release.\r\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.6"
+ },
+ {
+  "tag": "1.0.5",
+  "name": "v1.0.5",
+  "date": "2026-11-13T23:11:20Z",
+  "body": "EmuFive 1.0.5\r\n\r\n- Fixed: external SSDs and hard drives were not found, only USB sticks (#23).\r\n- Fixed: changing the password in Settings did not work, so SSH could not be turned on (#17).\r\n- Fixed: with PS4 Multiboot 1.5.0 (kernel 7.3.3), the mouse pointer stayed on screen over games.\r\n\r\nTo update: Settings, System, Software update. The PS4 restarts after this update (it asks first).\r\nFrom 1.0.3 or earlier, start the update once by hand as the README's changelog says.\r\nNew installs use the `ps5-ps4-rootfs.tar.xz` of this release.\r\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.5"
+ },
+ {
+  "tag": "1.0.4",
+  "name": "v1.0.4",
+  "date": "2026-11-12T09:29:37Z",
+  "body": "## EmuFive 1.0.4\r\n\r\n- Fixed: Software update in Settings did not start (\"The update did not start.\") (#16).\r\n- Fixed: with EmuFive installed on a USB drive, games on a second USB drive were not found (#15).\r\n\r\n### Updating from 1.0.3 or earlier\r\n\r\nThe old Software update cannot start, so start this update once by hand:\r\n\r\n1. In EmuFive, turn on **SSH login** in Settings and connect the PS4 to the internet.\r\n2. From a PC on the same network: `ssh ps5@<PS4 address>` (password `ps5` unless you changed it).\r\n3. Run:\r\n   ```bash\r\n   sudo systemd-run --unit=emufive-update --collect /opt/ps5-on-ps4/bin/ps5-update install\r\n   ```\r\n4. Wait a few minutes, then restart from the home screen.\r\n\r\nIt installs every update you are missing (from 1.0.0 or 1.0.1 that includes 1.0.2's browser packages, about 110 MB). From 1.0.4 on, Software update in Settings works.\r\n\r\n### New installs\r\n\r\n`ps5-ps4-rootfs.tar.xz` below has 1.0.4 built in (install steps in the README).\r\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.4"
+ },
+ {
+  "tag": "1.0.3",
+  "name": "v1.0.3",
+  "date": "2026-11-11T14:46:55Z",
+  "body": "## EmuFive 1.0.3\r\n\r\n- Fixed: with EmuFive installed on the PS4 drive, the PS4 drive was not mounted, so games in `/user/home/PS5` did not show up (#7).\r\n\r\nTo update: Settings, System, Software update. The PS4 drive's games show up right after it, no restart needed. From 1.0.0 or 1.0.1, the update installs 1.0.2 first (its browser packages are about 110 MB, and the PS4 restarts after it).\r\n\r\nNew installs: `ps5-ps4-rootfs.tar.xz` below has 1.0.3 built in (install steps in the README).\r\n",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.3"
+ },
+ {
+  "tag": "1.0.2",
+  "name": "v1.0.2",
+  "date": "2026-11-11T11:58:04Z",
+  "body": "EmuFive 1.0.2\r\n\r\n- New: **Internet**, a web browser on the home screen, used with the controller. The left stick or the touchpad moves the pointer and X clicks, the right stick scrolls, Triangle types an address or a search, and OPTIONS opens the menu (bookmarks, zoom, search engine, mobile sites). The PS button goes back to the home screen.\r\n- Fixed: a USB drive pulled out while a game still had a file open was not mounted when it was plugged in again, so its games were not listed until the PS4 restarted.\r\n\r\nTo update: Settings, System, Software update. This update downloads the browser's packages from Debian, about 110 MB, so it takes a few minutes. The PS4 restarts after it (it asks first).\r\n\r\nNew installs: `ps5-ps4-rootfs.tar.xz` with PS4 Multiboot.",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.2"
+ },
+ {
+  "tag": "1.0.1",
+  "name": "v1.0.1",
+  "date": "2026-11-11T04:19:31Z",
+  "body": "EmuFive 1.0.1\r\n\r\n- EmuFive 1.0.1: Hollow Knight: Silksong runs on the PS4 Pro\r\n- KytyPS5: short PS4 CPU sites jump through a relay (patch 0007)\r\n- KytyPS5: no conditional rendering on the PS4's GPUs (patch 0006)",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.1"
+ },
+ {
+  "tag": "1.0.0",
+  "name": "v1.0.0",
+  "date": "2026-11-09T10:24:38Z",
+  "body": "## EmuFive 1.0.0\r\n\r\nThe first release of EmuFive: PS5 games on a jailbroken PS4, based on the [KytyPS5](https://github.com/KytyPS5/KytyPS5) PS5 emulator, built for the PS4's CPU, with Linux and the PS4's own GPU through Vulkan.\r\n\r\n> **Experimental.** On a PS4 Pro,  \"Sons of Sparta\" runs at about 40 FPS and more. Other games are still being tested, and many are slow for now.\r\n\r\n### What's in it\r\n\r\n- A home screen made for the controller, no keyboard needed: games from a USB drive, the PS4's own drive or a PC's shared folder.\r\n- The PS button menu during a game: resume, go home with the game paused, close it, volume, power.\r\n- Screenshots (PS + Square, or Share), with a QR code to open them on a phone.\r\n- Profiles with their own saves, trophies and play time.\r\n- Settings for appearance, controllers (light bar, vibration, button test), Wi-Fi, Bluetooth, sound, date and time, and 8 menu languages.\r\n- Software update in Settings, System: new versions install from this page, with roll back.\r\n- A quiet start and shutdown, with the EmuFive screen instead of a black screen or text.\r\n- Built for big TVs: smooth edges at 1080p.\r\n\r\n### Install\r\n\r\nNeeds a jailbroken PS4 with GoldHEN and [PS4 Multiboot](https://github.com/blue0x1/ps4-multiboot).\r\n\r\n1. Copy the PS4 Multiboot files (`bzImage`, `initramfs.cpio.gz`, `bootargs.txt` to `/data/linux/boot/`, and `linux-2048mb.bin` to `/data/payloads/`).\r\n2. Copy `ps5-ps4-rootfs.tar.xz` from this release to `/user/home/`. Keep its name.\r\n3. Run `linux-2048mb.bin` from GoldHEN, then pick **EmuFive** and **Install to PS4** or **Install to USB drive**.\r\n\r\nThe full steps are in the [README](https://github.com/blue0x1/EmuFive#installing).\r\n\r\n### Download\r\n\r\n| File | SHA-256 |\r\n|---|---|\r\n| `ps5-ps4-rootfs.tar.xz` | `319926a06148f8e979f66cc486ea9b185ce5a4f6dbf72a9b0d2fe01dff5fa6a3` |\r\n\r\n### Thanks\r\n\r\n[KytyPS5](https://github.com/KytyPS5/KytyPS5), and [Kyty](https://github.com/InoriRus/Kyty) by InoriRus, the emulator KytyPS5 is based on.",
+  "url": "https://github.com/blue0x1/EmuFive/releases/tag/1.0.0"
+ }
+]
